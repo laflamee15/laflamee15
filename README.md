@@ -1,5 +1,16 @@
 ## Hi there 👋 I'm Emman!
+> Aspiring Full-Stack Developer
 
+![Profile Views](https://komarev.com/ghpvc/?username=laflamee15&label=Profile%20views&color=blueviolet&style=flat)
+
+About Me
+
+- 💻 IT Student & Aspiring Full-Stack Developer
+- 🌐 Interested in Web Development
+- ☕ Currently a 2nd-year IT student at PHINMA University of Pangasinan
+- 🧠 Always learning and experimenting with new technologies
+- 🚀 Building projects to improve my development skills
+- 🎯 Working toward becoming a professional software developer
 
 Skills
 <p>
